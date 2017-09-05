@@ -16,4 +16,4 @@ You can use this to download a part of the repository: [DownGit](https://minhask
 
 ![xkcd fixing problems](https://www.explainxkcd.com/wiki/images/1/1c/fixing_problems.png)
 
-![xkcd RTL] (https://imgs.xkcd.com/comics/rtl.png)
+![xkcd RTL](https://imgs.xkcd.com/comics/rtl.png)
