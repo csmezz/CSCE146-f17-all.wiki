@@ -3,34 +3,23 @@
 
 [Supplimental Instruction Site](https://sites.google.com/site/uscsupplementalinstruction/home/csce-240/001)
 
-[[Worksheets | Worksheets]]
+## Sections of the Github Repository
+[Worksheets](about:blank)
 
-## Tutorials
+[Practice Projects](https://github.com/csmezz/CSCE146-f17-all/tree/master/PracticeProjects)
 
-[[Connecting to the Linux Lab Remotely | Remote-login]]
-
-## Example Code
-
-[[Hello World Program | Hello-World-Program]]
-
-[[Conditional Statements | Conditional-Statements]]
-
-[[Loops | Loops]]
-
-[[Makefile Examples | Makefile-Examples]]
+[Exam Reviews](about:blank)
 
 ## Helpful Links
 
-[Class Site](https://cse.sc.edu/~jtang/CSE240S17/)
+[Class Site](https://cse.sc.edu/~shephejj/csce146/)
 
-[C++ Resources](http://www.cplusplus.com/)
+[Java Resources](http://www.cplusplus.com/)
 
-[Online C++ Compiler](http://cpp.sh/)
+[JavaDocs (Java 8)](https://docs.oracle.com/javase/8/docs/api/)
 
 [Download a part of the Repository](https://minhaskamal.github.io/DownGit/#/home)
 
 [CEC Login Page](https://cse.sc.edu/user/login?destination=node)
-
-[Using SSH and PuTTY](https://cse.sc.edu/resources/remote_login.html)
 
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
