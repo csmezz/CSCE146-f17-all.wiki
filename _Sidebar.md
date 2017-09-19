@@ -10,6 +10,8 @@
 
 [Exam Reviews](about:blank)
 
+[Solutions](https://github.com/csmezz/CSCE146-f17-all/tree/master/Solutions)
+
 ## Helpful Links
 
 [Class Site](https://cse.sc.edu/~shephejj/csce146/)
