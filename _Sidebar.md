@@ -20,6 +20,8 @@
 
 [JavaDocs (Java 8)](https://docs.oracle.com/javase/8/docs/api/)
 
+[Sorting Algorithm Visualizer](http://panthema.net/2013/sound-of-sorting/)
+
 [Download a part of the Repository](https://minhaskamal.github.io/DownGit/#/home)
 
 [CEC Login Page](https://cse.sc.edu/user/login?destination=node)
