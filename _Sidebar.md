@@ -8,7 +8,7 @@
 
 [Practice Projects](https://github.com/csmezz/CSCE146-f17-all/tree/master/PracticeProjects)
 
-[Exam Reviews](about:blank)
+[Exam Reviews](https://github.com/csmezz/CSCE146-f17-all/tree/master/ExamReviews)
 
 [Solutions](https://github.com/csmezz/CSCE146-f17-all/tree/master/Solutions)
 
