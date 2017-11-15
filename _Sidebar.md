@@ -4,7 +4,7 @@
 [Supplimental Instruction Site](https://sites.google.com/site/uscsupplementalinstruction/home/csce-240/001)
 
 ## Sections of the Github Repository
-[Worksheets](about:blank)
+[Worksheets](https://github.com/csmezz/CSCE146-f17-all/tree/master/Worksheets)
 
 [Practice Projects](https://github.com/csmezz/CSCE146-f17-all/tree/master/PracticeProjects)
 
